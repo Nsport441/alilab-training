@@ -30,11 +30,13 @@ describe('exerciseNameText', () => {
 
 // QA 1.3.9: the accent swatches' screen-reader names were the internal keys ("lime", "sky").
 describe('ACCENT_NAMES', () => {
-  it('names every accent, in every language pack', async () => {
-    const { ACCENTS, ACCENT_NAMES } = await import('./format.js')
+  it('names every accent and localizes the color names', async () => {
+    const { ACCENTS, ACCENT_NAMES, DEFAULT_ACCENT } = await import('./format.js')
     expect(Object.keys(ACCENT_NAMES).sort()).toEqual(Object.keys(ACCENTS).sort())
+    expect(ACCENT_NAMES[DEFAULT_ACCENT]).toBe('AliLab')
+    const colorNames = Object.entries(ACCENT_NAMES).filter(([key]) => key !== DEFAULT_ACCENT)
     const packs = import.meta.glob('../locales/*.js', { eager: true, import: 'default' })
     for (const [file, pack] of Object.entries(packs))
-      for (const name of Object.values(ACCENT_NAMES)) expect(pack[name], `${file}: ${name}`).toBeTruthy()
+      for (const [, name] of colorNames) expect(pack[name], `${file}: ${name}`).toBeTruthy()
   })
 })

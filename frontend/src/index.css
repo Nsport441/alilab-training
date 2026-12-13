@@ -20,21 +20,21 @@
 /* ---------------------------------------------------------------- tokens -- */
 :root {
   /* surfaces — dark is the default */
-  --bg:        #08121a;
-  --bg-el:     #10202c;
-  --surface:   #182c38;
-  --surface-2: #253b48;
-  --surface-3: #354b57;
+  --bg:        #071c39;
+  --bg-el:     #0c2240;
+  --surface:   #102544;
+  --surface-2: #183556;
+  --surface-3: #224467;
 
   /* text */
   --label:     #ffffff;
-  --label-2:   rgba(235,235,245,.60);
-  --label-3:   rgba(235,235,245,.32);
-  --label-4:   rgba(235,235,245,.18);
+  --label-2:   #b9cee6;
+  --label-3:   rgba(185,206,230,.64);
+  --label-4:   rgba(185,206,230,.36);
 
   /* lines */
-  --sep:       rgba(84,84,88,.60);
-  --sep-op:    rgba(84,84,88,.34);   /* for edges sitting over blur */
+  --sep:       rgba(185,206,230,.24);
+  --sep-op:    rgba(185,206,230,.16);   /* for edges sitting over blur */
   --hair:      .5px;
 
   /* system palette (iOS dark values) */
@@ -43,9 +43,12 @@
   --purple:#bf5af2; --mint:#63e6e2; --brown:#ac8e68; --grey:#8e8e93;
 
   /* accent (per-account, synced) */
-  --acc:  var(--green);
-  --acc-2:#248a3d;
-  --on-acc:#000000;
+  --brand-accent:#15f7cc;
+  --brand-active:#04c9e5;
+  --brand-ink:#071c39;
+  --acc:var(--brand-accent);
+  --acc-2:var(--brand-active);
+  --on-acc:var(--brand-ink);
   --acc-soft: color-mix(in srgb, var(--acc) 16%, transparent);
   --acc-line: color-mix(in srgb, var(--acc) 38%, transparent);
 
@@ -71,25 +74,26 @@
 }
 
 :root[data-theme="light"] {
-  --bg:        #f1f6f8;
-  --bg-el:     #f7fafb;
+  --bg:        #eaf4ff;
+  --bg-el:     #f6faff;
   --surface:   #ffffff;
-  --surface-2: #ececef;
-  --surface-3: #e3e3e8;
+  --surface-2: #e3effc;
+  --surface-3: #d5e6f8;
 
-  --label:     #000000;
-  --label-2:   rgba(60,60,67,.60);
-  --label-3:   rgba(60,60,67,.30);
-  --label-4:   rgba(60,60,67,.16);
+  --label:     #102544;
+  --label-2:   #49647d;
+  --label-3:   rgba(73,100,125,.76);
+  --label-4:   rgba(73,100,125,.48);
 
-  --sep:       rgba(60,60,67,.29);
-  --sep-op:    rgba(60,60,67,.20);
+  --sep:       rgba(73,100,125,.29);
+  --sep-op:    rgba(73,100,125,.20);
 
   --blue:#007aff; --green:#34c759; --red:#ff3b30; --orange:#ff9500;
   --yellow:#ffcc00; --teal:#30b0c7; --indigo:#5856d6; --pink:#ff2d55;
   --purple:#af52de; --mint:#00c7be; --brown:#a2845e; --grey:#8e8e93;
-  --acc-2:#248a3d;
-  --on-acc:#ffffff;
+  --brand-accent:#084995;
+  --brand-active:#02245c;
+  --brand-ink:#ffffff;
 }
 
 /* accents — Apple's system colours, so a recolour never looks off-system */
@@ -103,8 +107,7 @@
 :root[data-accent="gold"]  { --acc:var(--yellow); --acc-2:#b25000; --on-acc:#000 }
 /* Label colour on a filled accent button is picked per accent by measured contrast,
    not by taste. Button text is 17px/600, so the AA bar is 3:1 (large text). White on
-   the light-theme green is 2.22:1 and on teal 2.57:1 — both fail, and green is the
-   DEFAULT accent, so every primary button in light mode was failing. Black scores
+   the light-theme green is 2.22:1 and on teal 2.57:1. Black scores
    9.46 / 8.16 there. Blue, purple, pink and red keep white (3.5–4.1:1), which both
    passes and matches the platform convention. */
 :root[data-theme="light"][data-accent="lime"],
