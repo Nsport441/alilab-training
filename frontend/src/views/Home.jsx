@@ -74,7 +74,13 @@ export default function Home() {
 
   return <div className="narrow">
     <div className="hdr">
-      <div><h1>{user ? t('Hi {0}', user.name) : APP_NAME}</h1><div className="sub">{today.toLocaleDateString(dateLocale(), { weekday: 'long', day: 'numeric', month: 'long' })}</div></div>
+      <div className="alilab-home-brand">
+        <img className="alilab-mark" src="./alilab-mark.svg" alt="" width="44" height="44" />
+        <div>
+          <h1>{user ? t('Hi {0}', user.name) : APP_NAME}</h1>
+          <div className="sub">{today.toLocaleDateString(dateLocale(), { weekday: 'long', day: 'numeric', month: 'long' })}</div>
+        </div>
+      </div>
       <div className="home-header-actions">
         <AppGuideButton />
         <button className="iconbtn" onClick={() => nav('/settings')} aria-label={t('Settings')}><Icon name="gear" /></button>

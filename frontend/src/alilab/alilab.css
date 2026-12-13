@@ -7,7 +7,19 @@
   font-display:swap;
 }
 
-.alilab-mark { display:block; margin:8px auto 4px; border-radius:20px; }
+.alilab-mark {
+  display:block;
+  flex:none;
+  background:#eaf4ff;
+  border-radius:26%;
+}
+.alilab-home-brand {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  min-width:0;
+}
+.alilab-home-brand > div { min-width:0; }
 .overview-metrics { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin:16px 0; }
 .overview-metrics>div { background:var(--surface-2); padding:14px; border-radius:var(--r); min-width:0; }
 .overview-metrics dt { font-size:14px; color:var(--label-2); margin-bottom:8px; }
@@ -54,9 +66,8 @@
 .alilab-login-card .login-lang button { min-height:36px; }
 .alilab-login-brand { text-align:center; }
 .alilab-login-brand .alilab-mark {
-  width:68px;
-  height:68px;
-  border-radius:18px;
+  width:88px;
+  height:88px;
   margin:0 auto 14px;
 }
 .alilab-login-brand h1 {

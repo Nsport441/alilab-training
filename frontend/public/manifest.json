@@ -6,10 +6,11 @@
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#0c0e12",
-  "theme_color": "#0c0e12",
+  "background_color": "#071c39",
+  "theme_color": "#071c39",
   "icons": [
-    { "src": "alilab-icon-180.png", "sizes": "180x180", "type": "image/png", "purpose": "any" },
-    { "src": "alilab-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+    { "src": "alilab-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "alilab-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "alilab-icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ]
 }

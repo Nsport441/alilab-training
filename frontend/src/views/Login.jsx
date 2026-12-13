@@ -43,7 +43,7 @@ export default function Login() {
       options={[{ value: 'fa', label: LANGS.fa }, { value: 'en', label: LANGS.en }]}
       onChange={v => useStore.getState().update(s => { s.lang = v; s.langAuto = false })} />
     <header className="alilab-login-brand">
-      <img className="alilab-mark" src="./alilab-mark.svg" alt="" width="72" height="72" />
+      <img className="alilab-mark" src="./alilab-mark.svg" alt="" width="88" height="88" />
       <h1>{APP_NAME}</h1>
       <p>{t('Your workouts. Your weights. Your profile.')}</p>
     </header>
