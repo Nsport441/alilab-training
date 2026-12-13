@@ -41,8 +41,11 @@
   },
   "overrides": {
     "rimraf": {
-      "glob": "14.0.3"
+      "glob": "14.0.6"
     },
-    "picomatch": "npm:@ryotsu/picomatch@4.0.7-a"
+    "picomatch": "npm:@ryotsu/picomatch@4.0.7-a",
+    "@capacitor/cli": {
+      "tar": "8.1.8"
+    }
   }
 }
